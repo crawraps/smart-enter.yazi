@@ -1,6 +1,6 @@
 <div align="center"><h1>smart-enter.yazi</h1></div>
 
-Yazi plugin that intelligently enters directories or opens files. When the hovered item is a directory, it enters it; when it's a file, it opens it — replacing the need for separate "enter" and "open" keybindings with a single unified key.
+Yazi plugin to enter directories or open files with a single key.
 
 <!-- ![showcase](https://github.com/crawraps/smart-enter.yazi/assets/VIDEO_OR_IMAGE_ID) -->
 
